@@ -1,3 +1,3 @@
-This is first
+This is frst
 This is second line
-This is 3 rd line
+This is third line
